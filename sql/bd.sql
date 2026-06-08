@@ -6,13 +6,13 @@ CREATE TABLE produtos (
     nome VARCHAR(255) NOT NULL,
     valor DECIMAL(10,2) NOT NULL,
     quantidade INT NOT NULL,
-    categoria VARCHAR(255) NOT NULL,
+    categoria VARCHAR(255) NOT NULL
 );
 
 CREATE TABLE movimentacoes (
     id INT PRIMARY KEY AUTO_INCREMENT,
     dt DATE NOT NULL,
-    tipo VARCHAR(255) NOT NULL,
+    tipo VARCHAR(10) NOT NULL,
     quantidade INT NOT NULL,
     id_produto INT NOT NULL,
     FOREIGN KEY (id_produto) REFERENCES produtos(id)
